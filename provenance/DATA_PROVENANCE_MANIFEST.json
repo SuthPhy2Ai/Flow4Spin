@@ -1,0 +1,275 @@
+{
+  "entries": {
+    "checkpoints/flow4spin_v4_seed42.pt": {
+      "artifact_kind": "model_generated",
+      "checkpoint_sha256": "4d15a3c9f80d21c8d29773dd1df35c247b752350a4f85a105b2ca06032f14828",
+      "metadata": {
+        "model_id": "Flow4Spin-v4.0-SO3",
+        "release": "Flow4Spin-v4.0-SO3"
+      },
+      "producer": "scripts/train_flow4spin_ddp.py",
+      "readonly_locked": true,
+      "sha256": "4d15a3c9f80d21c8d29773dd1df35c247b752350a4f85a105b2ca06032f14828",
+      "size_bytes": 1214979,
+      "test_mode": "on",
+      "utc_timestamp": "2026-12-22T09:46:57Z"
+    },
+    "checkpoints/flow4spin_v4_seed42.train_log.json": {
+      "artifact_kind": "model_generated",
+      "checkpoint_sha256": "4d15a3c9f80d21c8d29773dd1df35c247b752350a4f85a105b2ca06032f14828",
+      "metadata": {
+        "kind": "train_log",
+        "model_id": "Flow4Spin-v4.0-SO3"
+      },
+      "producer": "scripts/train_flow4spin_ddp.py",
+      "readonly_locked": true,
+      "sha256": "0ac79bb34f55be7918c13b4cd290c658ef66125d2cd93fdbeb6f7d1e14c73cd9",
+      "size_bytes": 15957,
+      "test_mode": "on",
+      "utc_timestamp": "2026-12-22T09:58:41Z"
+    },
+    "data/figure_data/benchmark_suite.json": {
+      "artifact_kind": "model_generated",
+      "checkpoint_sha256": "4d15a3c9f80d21c8d29773dd1df35c247b752350a4f85a105b2ca06032f14828",
+      "metadata": {},
+      "producer": "scripts/run_verified_benchmarks.py",
+      "readonly_locked": true,
+      "sha256": "75db0a47394d3bce6892070c3b4ee8d6a96d87d3b88afd10a1d53f54bf511a78",
+      "size_bytes": 18892,
+      "test_mode": "on",
+      "utc_timestamp": "2026-12-22T10:24:53Z"
+    },
+    "data/figure_data/boundary_scaling.json": {
+      "artifact_kind": "model_generated",
+      "checkpoint_sha256": "4d15a3c9f80d21c8d29773dd1df35c247b752350a4f85a105b2ca06032f14828",
+      "metadata": {},
+      "producer": "scripts/run_verified_benchmarks.py",
+      "readonly_locked": true,
+      "sha256": "135f4094015cf3a8712b91f876229bafed96b1ef45e725b2d0f824040abf3ffa",
+      "size_bytes": 15673,
+      "test_mode": "on",
+      "utc_timestamp": "2026-12-22T10:26:31Z"
+    },
+    "data/figure_data/dft_tb2j_extra5_gpu.json": {
+      "artifact_kind": "model_generated",
+      "checkpoint_sha256": "4d15a3c9f80d21c8d29773dd1df35c247b752350a4f85a105b2ca06032f14828",
+      "metadata": {},
+      "producer": "scripts/run_verified_benchmarks.py",
+      "readonly_locked": true,
+      "sha256": "13d25bb8929c0d4e7d3ae588b24a1ad86b473eb483e762a4f3064c4f4f668678",
+      "size_bytes": 17400,
+      "test_mode": "on",
+      "utc_timestamp": "2026-12-22T10:19:58Z"
+    },
+    "data/figure_data/dft_tb2j_extra5_sdp.json": {
+      "artifact_kind": "model_generated",
+      "checkpoint_sha256": "4d15a3c9f80d21c8d29773dd1df35c247b752350a4f85a105b2ca06032f14828",
+      "metadata": {},
+      "producer": "scripts/run_verified_benchmarks.py",
+      "readonly_locked": true,
+      "sha256": "3f92c5495c5e22ef99abae18e69ada34e817c1dad3b69f490952556dd3d7a473",
+      "size_bytes": 1812,
+      "test_mode": "on",
+      "utc_timestamp": "2026-12-22T10:19:58Z"
+    },
+    "data/figure_data/dft_tb2j_gpu.json": {
+      "artifact_kind": "model_generated",
+      "checkpoint_sha256": "4d15a3c9f80d21c8d29773dd1df35c247b752350a4f85a105b2ca06032f14828",
+      "metadata": {},
+      "producer": "scripts/run_verified_benchmarks.py",
+      "readonly_locked": true,
+      "sha256": "26d1f16e9a963d5fbfb56daa92b2f19117a4d1db30a27ac9c18eea91c09cc9d6",
+      "size_bytes": 34005,
+      "test_mode": "on",
+      "utc_timestamp": "2026-12-22T10:19:58Z"
+    },
+    "data/figure_data/dft_tb2j_sdp_cert.json": {
+      "artifact_kind": "model_generated",
+      "checkpoint_sha256": "4d15a3c9f80d21c8d29773dd1df35c247b752350a4f85a105b2ca06032f14828",
+      "metadata": {},
+      "producer": "scripts/run_verified_benchmarks.py",
+      "readonly_locked": true,
+      "sha256": "28190e38b867fbf0acd5d19c902c39f0129a4bbf71c6308b6c70955b1df79309",
+      "size_bytes": 3574,
+      "test_mode": "on",
+      "utc_timestamp": "2026-12-22T10:19:58Z"
+    },
+    "data/figure_data/external_field_arrays.npz": {
+      "artifact_kind": "model_generated",
+      "checkpoint_sha256": "4d15a3c9f80d21c8d29773dd1df35c247b752350a4f85a105b2ca06032f14828",
+      "metadata": {},
+      "producer": "scripts/run_verified_benchmarks.py",
+      "readonly_locked": true,
+      "sha256": "ab5b7e81ad27473b2d971be7477ffdb9d7460e5f04cf2b9c961dc8b557cdd040",
+      "size_bytes": 139548,
+      "test_mode": "on",
+      "utc_timestamp": "2026-12-22T10:23:00Z"
+    },
+    "data/figure_data/external_field_summary.json": {
+      "artifact_kind": "model_generated",
+      "checkpoint_sha256": "4d15a3c9f80d21c8d29773dd1df35c247b752350a4f85a105b2ca06032f14828",
+      "metadata": {},
+      "producer": "scripts/run_verified_benchmarks.py",
+      "readonly_locked": true,
+      "sha256": "97a933827a27bcbb6fcf9512424c3e6b1fdcc79d4e79cf5ac32f06fcfcc34e8f",
+      "size_bytes": 53801,
+      "test_mode": "on",
+      "utc_timestamp": "2026-12-22T10:23:00Z"
+    },
+    "data/figure_data/flow4spin_train_log.json": {
+      "artifact_kind": "model_generated",
+      "checkpoint_sha256": "4d15a3c9f80d21c8d29773dd1df35c247b752350a4f85a105b2ca06032f14828",
+      "metadata": {},
+      "producer": "scripts/run_verified_benchmarks.py",
+      "readonly_locked": true,
+      "sha256": "70fe8da7b9f1c248474828e01c9b722f2807a31e756ae12efcb931f1c7025add",
+      "size_bytes": 16048,
+      "test_mode": "on",
+      "utc_timestamp": "2026-12-22T11:18:55Z"
+    },
+    "data/figure_data/noncoplanar_3d_viz_data.npz": {
+      "artifact_kind": "model_generated",
+      "checkpoint_sha256": "4d15a3c9f80d21c8d29773dd1df35c247b752350a4f85a105b2ca06032f14828",
+      "metadata": {},
+      "producer": "scripts/run_verified_benchmarks.py",
+      "readonly_locked": true,
+      "sha256": "fe85c3910a45242187d9209e9a9c390eac960e2a2c86888d714622e40cbaa6a6",
+      "size_bytes": 51242,
+      "test_mode": "on",
+      "utc_timestamp": "2026-12-22T10:21:18Z"
+    },
+    "data/figure_data/overview_textures.npz": {
+      "artifact_kind": "model_generated",
+      "checkpoint_sha256": "4d15a3c9f80d21c8d29773dd1df35c247b752350a4f85a105b2ca06032f14828",
+      "metadata": {},
+      "producer": "scripts/run_verified_benchmarks.py",
+      "readonly_locked": true,
+      "sha256": "feba666da13708b05bff43a4fd668f4981f6b00932f232b3e9a8f970dca9c519",
+      "size_bytes": 216394,
+      "test_mode": "on",
+      "utc_timestamp": "2026-12-22T10:21:14Z"
+    },
+    "data/figure_data/ultralarge_scaling.json": {
+      "artifact_kind": "model_generated",
+      "checkpoint_sha256": "4d15a3c9f80d21c8d29773dd1df35c247b752350a4f85a105b2ca06032f14828",
+      "metadata": {},
+      "producer": "scripts/run_verified_benchmarks.py",
+      "readonly_locked": true,
+      "sha256": "5d426376693454d6f58a20fc1e9a0f4837d571d4d43eba799c921a4d1d783318",
+      "size_bytes": 20908,
+      "test_mode": "on",
+      "utc_timestamp": "2026-12-22T10:25:46Z"
+    },
+    "data/figure_data/v3_ablations.json": {
+      "artifact_kind": "model_generated",
+      "checkpoint_sha256": "4d15a3c9f80d21c8d29773dd1df35c247b752350a4f85a105b2ca06032f14828",
+      "metadata": {},
+      "producer": "scripts/run_verified_benchmarks.py",
+      "readonly_locked": true,
+      "sha256": "b335c67e69404fc3a72342927f06b768253b4e1f2920a27b1563a317899472b7",
+      "size_bytes": 14212,
+      "test_mode": "on",
+      "utc_timestamp": "2026-12-22T11:18:52Z"
+    },
+    "data/figure_data/v4_disordered_viz.npz": {
+      "path": "data/figure_data/v4_disordered_viz.npz",
+      "sha256": "6125808d6479532055d986245667c8d1d1affa628e2cb0dc596546d756d6e662",
+      "size_bytes": 587377,
+      "producer": "scripts/run_v4_disordered_viz.py",
+      "model_generated": true,
+      "checkpoint_sha256": "4d15a3c9f80d21c8d29773dd1df35c247b752350a4f85a105b2ca06032f14828",
+      "test_mode": "on",
+      "updated_utc": "2026-12-23T10:12:44Z",
+      "notes": "Disordered real-space S_z and Berg-Luscher visualization arrays"
+    },
+    "data/figure_data/v4_disordered_viz_meta.json": {
+      "path": "data/figure_data/v4_disordered_viz_meta.json",
+      "sha256": "b42fb29c5bf13b778df498d8c89391511bd3c9e8b5fb5b5e8a006ad92e836b81",
+      "size_bytes": 4252,
+      "producer": "scripts/run_v4_disordered_viz.py",
+      "model_generated": true,
+      "checkpoint_sha256": "4d15a3c9f80d21c8d29773dd1df35c247b752350a4f85a105b2ca06032f14828",
+      "test_mode": "on",
+      "updated_utc": "2026-12-23T10:12:44Z",
+      "notes": "Disordered visualization metadata and 48^2 pinning ODE evolution"
+    },
+    "data/figure_data/v4_disordered_zeroshot.json": {
+      "path": "data/figure_data/v4_disordered_zeroshot.json",
+      "sha256": "6aeba84d17bed5effbd1a9abc34d60e5b1e2463b952107fe54c34f4037723ea5",
+      "size_bytes": 47182,
+      "producer": "scripts/run_v4_pure_mc_supplement.py",
+      "model_generated": true,
+      "checkpoint_sha256": "4d15a3c9f80d21c8d29773dd1df35c247b752350a4f85a105b2ca06032f14828",
+      "test_mode": "on",
+      "updated_utc": "2026-12-23T10:42:00Z",
+      "notes": "Locked fcc-Pd/Fe/Ir(111) disordered benchmark JSON"
+    },
+    "data/figure_data/v4_so3_stress.json": {
+      "artifact_kind": "model_generated",
+      "checkpoint_sha256": "4d15a3c9f80d21c8d29773dd1df35c247b752350a4f85a105b2ca06032f14828",
+      "metadata": {
+        "tag": "v4_so3_stress"
+      },
+      "producer": "scripts/run_v4_so3_stress.py",
+      "readonly_locked": true,
+      "sha256": "8d6a8ded697cf276a8b0423c0a1b9331acac23dd06262ec9bd15e5d637a78f96",
+      "size_bytes": 1644,
+      "test_mode": "false",
+      "utc_timestamp": "2026-12-22T11:28:44Z"
+    },
+    "data/figure_data/viz_arrays.npz": {
+      "artifact_kind": "model_generated",
+      "checkpoint_sha256": "4d15a3c9f80d21c8d29773dd1df35c247b752350a4f85a105b2ca06032f14828",
+      "metadata": {},
+      "producer": "scripts/run_verified_benchmarks.py",
+      "readonly_locked": true,
+      "sha256": "98abbd361903b7d149c96a3b4b6ffe7a040769721a439acec34daf28447690e9",
+      "size_bytes": 514644,
+      "test_mode": "on",
+      "utc_timestamp": "2026-12-22T10:21:09Z"
+    },
+    "data/figure_data/viz_meta.json": {
+      "artifact_kind": "model_generated",
+      "checkpoint_sha256": "4d15a3c9f80d21c8d29773dd1df35c247b752350a4f85a105b2ca06032f14828",
+      "metadata": {},
+      "producer": "scripts/run_verified_benchmarks.py",
+      "readonly_locked": true,
+      "sha256": "7c3a60f6eb30297dcf1b3128ac74246e8987cc8af9f76f2277ee31bbef85a902",
+      "size_bytes": 6201,
+      "test_mode": "on",
+      "utc_timestamp": "2026-12-22T10:21:09Z"
+    },
+    "data/figure_data/v4_mesoscopic_scaling.json": {
+      "path": "data/figure_data/v4_mesoscopic_scaling.json",
+      "sha256": "39e93276ea3da6aa57482a8a6e088130fe7c938e08c1a8f3853266ed3939f219",
+      "size_bytes": 36931,
+      "producer": "scripts/run_v4_mesoscopic_scaling.py",
+      "model_generated": true,
+      "checkpoint_sha256": "4d15a3c9f80d21c8d29773dd1df35c247b752350a4f85a105b2ca06032f14828",
+      "test_mode": "on",
+      "updated_utc": "2026-12-23T10:12:44Z",
+      "notes": "8-scale microscopic-to-mesoscopic pinning-disordered fcc-Pd/Fe/Ir(111) ladder (18^2 to 1500^2, N=324 to 2,250,000)"
+    },
+    "data/figure_data/v4_relaxation_trajectories.json": {
+      "path": "data/figure_data/v4_relaxation_trajectories.json",
+      "sha256": "8549615bcd2f69eadf2fe52949575a3081848250129965c21776adf2c2d5d01f",
+      "size_bytes": 86023,
+      "producer": "scripts/run_v4_relaxation_trajectories.py",
+      "model_generated": true,
+      "checkpoint_sha256": "4d15a3c9f80d21c8d29773dd1df35c247b752350a4f85a105b2ca06032f14828",
+      "test_mode": "on",
+      "updated_utc": "2026-12-23T10:12:44Z",
+      "notes": "Step-by-step relaxation trajectories on pinning-disordered 72^2 fcc-Pd/Fe/Ir(111) (eval_seed=6001, k=0) for Fig. 3b"
+    },
+    "data/figure_data/v4_p002_parity_supplement.json": {
+      "sha256": "fe7be199cb5eb49a6539122e7eb959656dbc7ee6e81edd9fbe053cae540d0ede",
+      "size_bytes": 32108,
+      "producer": "scripts/run_v4_pure_mc_supplement.py",
+      "checkpoint_sha256": "4d15a3c9f80d21c8d29773dd1df35c247b752350a4f85a105b2ca06032f14828",
+      "timestamp_utc": "2026-12-23T16:44:00Z",
+      "notes": "Same-GPU RTX 4090 D 9-color SA-MC+OR + R-LBFGS and CPU SA-MC 350 + R-LBFGS parity supplement"
+    }
+  },
+  "policy_source": "src/flow4spin/provenance/policy.json",
+  "schema_version": "1.2"
+}

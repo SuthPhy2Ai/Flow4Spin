@@ -1,0 +1,8 @@
+# Table of contents for the Flow4Spin Jupyter Book
+format: jb-book
+root: intro
+chapters:
+  - file: 01_dataset_inspection
+  - file: 02_training_workflow
+  - file: 03_inference_and_certification
+  - file: 04_figure_reproduction

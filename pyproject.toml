@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flow4spin"
+version = "4.0.0"
+description = "Flow4Spin: Primal-Dual SO(3)-Equivariant Riemannian Flow Matching and Exact Periodic Certification for Noncollinear and Frustrated Magnets"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+authors = [
+    { name = "Flow4Spin Contributors" },
+]
+keywords = [
+    "computational-magnetism",
+    "noncollinear-magnetism",
+    "riemannian-flow-matching",
+    "equivariant-neural-networks",
+    "semidefinite-programming",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.11",
+    "torch>=2.1",
+]
+
+[project.urls]
+Homepage = "https://github.com/SuthPhy2Ai/Flow4Spin"
+Repository = "https://github.com/SuthPhy2Ai/Flow4Spin"
+Issues = "https://github.com/SuthPhy2Ai/Flow4Spin/issues"
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4", "cvxpy>=1.4", "clarabel>=0.7"]
+docs = ["jupyter-book>=1.0", "myst-nb>=1.0", "ipykernel>=6.25", "matplotlib>=3.8"]
+cluster-sdp = ["cvxpy>=1.4", "clarabel>=0.7"]
+spirit = ["spirit>=2.1"]
+figures = ["matplotlib>=3.8", "scipy>=1.11", "ase>=3.22", "hofmann>=0.2", "pyvista>=0.43"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+flow4spin = ["provenance/policy.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

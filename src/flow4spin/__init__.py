@@ -1,0 +1,76 @@
+"""Flow4Spin: Exact SO(3)-Equivariant Riemannian Flow Matching & Certified Tensor Max-Cut SDP."""
+
+from .diagnostics import is_test_mode, run_all_diagnostics, set_test_mode, test_mode_context
+from .neural import (
+    Flow4SpinResult,
+    Flow4SpinSolver,
+    SpinFlowNet,
+    SpinFlowProposal,
+    integrate_spin_flow,
+    polish_riemannian_torch,
+    polish_rlbfgs_torch,
+    problem_to_torch_graph,
+)
+from .provenance import (
+    ProvenanceIntegrityError,
+    ProvenanceWriteViolationError,
+    VerifiedDataStore,
+    install_readonly_guard,
+    verify_caller_write_permission,
+)
+from .tensor import (
+    BaselineResult,
+    ExactTensorCertificate,
+    TensorSDPResult,
+    TensorSpinProblem,
+    berg_luscher_topological_charge,
+    build_chiral_skyrmion_2d,
+    build_commensurate_skyrmion_2d,
+    build_pd_fe_ir111,
+    build_triangular_120_afm,
+    certify_tensor_dual,
+    dmi_matrix,
+    load_tb2j_tensor,
+    relax_riemannian_s2,
+    solve_pt_overrelaxation,
+    solve_riemannian_lbfgs,
+    solve_tensor_periodic_sdp,
+)
+
+__version__ = "4.0.0"
+
+__all__ = [
+    "TensorSpinProblem",
+    "dmi_matrix",
+    "build_triangular_120_afm",
+    "build_chiral_skyrmion_2d",
+    "build_commensurate_skyrmion_2d",
+    "build_pd_fe_ir111",
+    "load_tb2j_tensor",
+    "berg_luscher_topological_charge",
+    "relax_riemannian_s2",
+    "BaselineResult",
+    "solve_pt_overrelaxation",
+    "solve_riemannian_lbfgs",
+    "TensorSDPResult",
+    "solve_tensor_periodic_sdp",
+    "ExactTensorCertificate",
+    "certify_tensor_dual",
+    "SpinFlowNet",
+    "SpinFlowProposal",
+    "Flow4SpinSolver",
+    "Flow4SpinResult",
+    "problem_to_torch_graph",
+    "integrate_spin_flow",
+    "polish_riemannian_torch",
+    "polish_rlbfgs_torch",
+    "is_test_mode",
+    "set_test_mode",
+    "test_mode_context",
+    "run_all_diagnostics",
+    "VerifiedDataStore",
+    "install_readonly_guard",
+    "verify_caller_write_permission",
+    "ProvenanceWriteViolationError",
+    "ProvenanceIntegrityError",
+]

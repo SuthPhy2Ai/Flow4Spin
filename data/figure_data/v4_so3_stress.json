@@ -1,0 +1,47 @@
+{
+  "schema": "flow4spin-v4-so3-stress-v1",
+  "checkpoint": "checkpoints/flow4spin_v4_seed42.pt",
+  "checkpoint_sha256": "4d15a3c9f80d21c8d29773dd1df35c247b752350a4f85a105b2ca06032f14828",
+  "systems": {
+    "Chiral2D_28x32": {
+      "n_sites": 896,
+      "n_rotations": 4,
+      "mean_ode_spin_equiv_err": 2.8123474393737524e-07,
+      "max_ode_spin_equiv_err": 1.3727584700973239e-05,
+      "max_abs_delta_pure_mev": 2.384185791015625e-07,
+      "base_pure_best_mev": -2.516178846359253
+    },
+    "Kagome_12x12": {
+      "n_sites": 432,
+      "n_rotations": 4,
+      "mean_ode_spin_equiv_err": 2.92490938136325e-07,
+      "max_ode_spin_equiv_err": 1.3036506061325781e-05,
+      "max_abs_delta_pure_mev": 3.5762786865234375e-07,
+      "base_pure_best_mev": -1.4134470224380493
+    },
+    "FeP_4x4x4": {
+      "n_sites": 256,
+      "n_rotations": 4,
+      "mean_ode_spin_equiv_err": 7.248842450735538e-07,
+      "max_ode_spin_equiv_err": 7.1358981585945e-06,
+      "max_abs_delta_pure_mev": 3.814697265625e-06,
+      "base_pure_best_mev": -41.6392936706543
+    },
+    "CuO_4x4x4": {
+      "n_sites": 512,
+      "n_rotations": 4,
+      "mean_ode_spin_equiv_err": 6.266683527655914e-07,
+      "max_ode_spin_equiv_err": 3.890772859449498e-06,
+      "max_abs_delta_pure_mev": 7.62939453125e-06,
+      "base_pure_best_mev": -94.63970184326172
+    },
+    "fcc48_pinDisorder": {
+      "n_sites": 2304,
+      "n_rotations": 4,
+      "mean_ode_spin_equiv_err": 6.253986981619164e-07,
+      "max_ode_spin_equiv_err": 1.6007648810045794e-05,
+      "max_abs_delta_pure_mev": 3.814697265625e-06,
+      "base_pure_best_mev": -30.491201400756836
+    }
+  }
+}

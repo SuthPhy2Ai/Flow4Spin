@@ -1,0 +1,72 @@
+[
+  {
+    "name": "FeP_4x4x4",
+    "n_sites": 256,
+    "basis": 4,
+    "n_edges": 32640,
+    "offset_per_site_mev": -0.2876,
+    "L_sdp_mev": -44.31979151280969,
+    "L_exact_mev": -44.31979650000002,
+    "spiral_mev": -41.766383119781345,
+    "verified": true,
+    "modes_checked": 64,
+    "sdp_s": 0.22586699947714806,
+    "cert_s": 0.3430047407746315
+  },
+  {
+    "name": "Mn5Si3_3x3x3",
+    "n_sites": 540,
+    "basis": 20,
+    "n_edges": 145530,
+    "offset_per_site_mev": -0.21808000000000016,
+    "L_sdp_mev": -118.82214852571937,
+    "L_exact_mev": -118.82215350000008,
+    "spiral_mev": -118.82212759126023,
+    "verified": true,
+    "modes_checked": 27,
+    "sdp_s": 17.67946696281433,
+    "cert_s": 13.491397250443697
+  },
+  {
+    "name": "CuO_4x4x4",
+    "n_sites": 512,
+    "basis": 8,
+    "n_edges": 87040,
+    "offset_per_site_mev": 0.00030000000000000003,
+    "L_sdp_mev": -99.7523154203984,
+    "L_exact_mev": -99.75232043750002,
+    "spiral_mev": -99.08852276197172,
+    "verified": true,
+    "modes_checked": 64,
+    "sdp_s": 2.4081565216183662,
+    "cert_s": 1.7678149454295635
+  },
+  {
+    "name": "FePS3_6x6x1",
+    "n_sites": 288,
+    "basis": 8,
+    "n_edges": 14112,
+    "offset_per_site_mev": 0.0,
+    "L_sdp_mev": -18.26547542860319,
+    "L_exact_mev": -18.265480375000003,
+    "spiral_mev": -18.26547500048229,
+    "verified": true,
+    "modes_checked": 36,
+    "sdp_s": 1.1978036761283875,
+    "cert_s": 0.6473802030086517
+  },
+  {
+    "name": "CrSBr_6x6x2",
+    "n_sites": 288,
+    "basis": 4,
+    "n_edges": 24048,
+    "offset_per_site_mev": 0.0,
+    "L_sdp_mev": -24.243313511276114,
+    "L_exact_mev": -24.243318500000008,
+    "spiral_mev": -24.243313511046647,
+    "verified": true,
+    "modes_checked": 72,
+    "sdp_s": 1.806187279522419,
+    "cert_s": 1.7841638661921024
+  }
+]

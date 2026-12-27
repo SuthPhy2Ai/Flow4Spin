@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.2",
+  "description": "Strict R/W permission whitelist ensuring only explicit core producer entrypoints can write data & checkpoints, while all plotting and analysis scripts are strictly read-only on data and code.",
+  "protected_data_zones": [
+    "data/figure_data",
+    "data/datasets",
+    "data/tb2j_examples",
+    "dataset",
+    "checkpoints",
+    "provenance"
+  ],
+  "manifest_audited_zones": [
+    "data/figure_data",
+    "data/datasets",
+    "checkpoints"
+  ],
+  "protected_code_zones": [
+    "src",
+    "scripts",
+    "tests",
+    "pyproject.toml",
+    "README.md",
+    ".git"
+  ],
+  "protected_data_extensions": [
+    ".json",
+    ".npz",
+    ".npy",
+    ".pt",
+    ".pth",
+    ".ckpt",
+    ".out",
+    ".csv",
+    ".pkl",
+    ".h5",
+    ".yaml",
+    ".toml"
+  ],
+  "write_whitelist": [
+    "scripts/train_flow4spin_ddp.py",
+    "scripts/build_dataset_v4_certified.py",
+    "scripts/refine_dataset_v4.py",
+    "scripts/run_verified_benchmarks.py",
+    "scripts/run_v4_disordered_benchmarks.py",
+    "scripts/run_v4_disordered_viz.py",
+    "scripts/run_v4_so3_stress.py",
+    "scripts/run_v4_mesoscopic_scaling.py",
+    "scripts/run_v4_pure_mc_supplement.py",
+    "scripts/run_v4_relaxation_trajectories.py"
+  ],
+  "readonly_consumers": [
+    "scripts/figures/",
+    "scripts/run_diagnostics.py",
+    "src/flow4spin/diagnostics/"
+  ],
+  "allowed_figure_output_extensions": [
+    ".pdf",
+    ".png",
+    ".svg",
+    ".eps"
+  ]
+}

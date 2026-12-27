@@ -1,0 +1,470 @@
+{
+  "file_count": 116,
+  "files": {
+    ".gitignore": {
+      "sha256": "a450f9ee454103bb3db64efc4fedf8d7dd4f39d9fb56e3a7d42cc7798b03bb7d",
+      "bytes": 212
+    },
+    "CITATION.cff": {
+      "sha256": "5cbcaa52480cb5a623ded2117bc3278786bb1181573616944ad11be0af90d4cf",
+      "bytes": 743
+    },
+    "LICENSE": {
+      "sha256": "29b5e49aff73aaad2d45a9924c80e35878c30d17a18c10b11cdab02f4385332e",
+      "bytes": 1079
+    },
+    "README.md": {
+      "sha256": "b556185cf8a002e60ad130b33745bc5191ff5d5e1fab5790f4513842b656db68",
+      "bytes": 15763
+    },
+    "checkpoints/flow4spin_v4_seed42.pt": {
+      "sha256": "4d15a3c9f80d21c8d29773dd1df35c247b752350a4f85a105b2ca06032f14828",
+      "bytes": 1214979
+    },
+    "checkpoints/flow4spin_v4_seed42.train_log.json": {
+      "sha256": "0ac79bb34f55be7918c13b4cd290c658ef66125d2cd93fdbeb6f7d1e14c73cd9",
+      "bytes": 15957
+    },
+    "data/figure_data/benchmark_suite.json": {
+      "sha256": "75db0a47394d3bce6892070c3b4ee8d6a96d87d3b88afd10a1d53f54bf511a78",
+      "bytes": 18892
+    },
+    "data/figure_data/boundary_scaling.json": {
+      "sha256": "135f4094015cf3a8712b91f876229bafed96b1ef45e725b2d0f824040abf3ffa",
+      "bytes": 15673
+    },
+    "data/figure_data/dft_tb2j_extra5_gpu.json": {
+      "sha256": "13d25bb8929c0d4e7d3ae588b24a1ad86b473eb483e762a4f3064c4f4f668678",
+      "bytes": 17400
+    },
+    "data/figure_data/dft_tb2j_extra5_sdp.json": {
+      "sha256": "3f92c5495c5e22ef99abae18e69ada34e817c1dad3b69f490952556dd3d7a473",
+      "bytes": 1812
+    },
+    "data/figure_data/dft_tb2j_gpu.json": {
+      "sha256": "26d1f16e9a963d5fbfb56daa92b2f19117a4d1db30a27ac9c18eea91c09cc9d6",
+      "bytes": 34005
+    },
+    "data/figure_data/dft_tb2j_sdp_cert.json": {
+      "sha256": "28190e38b867fbf0acd5d19c902c39f0129a4bbf71c6308b6c70955b1df79309",
+      "bytes": 3574
+    },
+    "data/figure_data/external_field_arrays.npz": {
+      "sha256": "ab5b7e81ad27473b2d971be7477ffdb9d7460e5f04cf2b9c961dc8b557cdd040",
+      "bytes": 139548
+    },
+    "data/figure_data/external_field_summary.json": {
+      "sha256": "97a933827a27bcbb6fcf9512424c3e6b1fdcc79d4e79cf5ac32f06fcfcc34e8f",
+      "bytes": 53801
+    },
+    "data/figure_data/flow4spin_train_log.json": {
+      "sha256": "70fe8da7b9f1c248474828e01c9b722f2807a31e756ae12efcb931f1c7025add",
+      "bytes": 16048
+    },
+    "data/figure_data/noncoplanar_3d_viz_data.npz": {
+      "sha256": "fe85c3910a45242187d9209e9a9c390eac960e2a2c86888d714622e40cbaa6a6",
+      "bytes": 51242
+    },
+    "data/figure_data/overview_textures.npz": {
+      "sha256": "feba666da13708b05bff43a4fd668f4981f6b00932f232b3e9a8f970dca9c519",
+      "bytes": 216394
+    },
+    "data/figure_data/ultralarge_scaling.json": {
+      "sha256": "5d426376693454d6f58a20fc1e9a0f4837d571d4d43eba799c921a4d1d783318",
+      "bytes": 20908
+    },
+    "data/figure_data/v3_ablations.json": {
+      "sha256": "b335c67e69404fc3a72342927f06b768253b4e1f2920a27b1563a317899472b7",
+      "bytes": 14212
+    },
+    "data/figure_data/v4_disordered_viz.npz": {
+      "sha256": "6125808d6479532055d986245667c8d1d1affa628e2cb0dc596546d756d6e662",
+      "bytes": 587377
+    },
+    "data/figure_data/v4_disordered_viz_meta.json": {
+      "sha256": "b42fb29c5bf13b778df498d8c89391511bd3c9e8b5fb5b5e8a006ad92e836b81",
+      "bytes": 4252
+    },
+    "data/figure_data/v4_disordered_zeroshot.json": {
+      "sha256": "6aeba84d17bed5effbd1a9abc34d60e5b1e2463b952107fe54c34f4037723ea5",
+      "bytes": 47182
+    },
+    "data/figure_data/v4_mesoscopic_scaling.json": {
+      "sha256": "39e93276ea3da6aa57482a8a6e088130fe7c938e08c1a8f3853266ed3939f219",
+      "bytes": 36931
+    },
+    "data/figure_data/v4_p002_parity_supplement.json": {
+      "sha256": "fe7be199cb5eb49a6539122e7eb959656dbc7ee6e81edd9fbe053cae540d0ede",
+      "bytes": 32108
+    },
+    "data/figure_data/v4_relaxation_trajectories.json": {
+      "sha256": "8549615bcd2f69eadf2fe52949575a3081848250129965c21776adf2c2d5d01f",
+      "bytes": 86023
+    },
+    "data/figure_data/v4_so3_stress.json": {
+      "sha256": "8d6a8ded697cf276a8b0423c0a1b9331acac23dd06262ec9bd15e5d637a78f96",
+      "bytes": 1644
+    },
+    "data/figure_data/viz_arrays.npz": {
+      "sha256": "98abbd361903b7d149c96a3b4b6ffe7a040769721a439acec34daf28447690e9",
+      "bytes": 514644
+    },
+    "data/figure_data/viz_meta.json": {
+      "sha256": "7c3a60f6eb30297dcf1b3128ac74246e8987cc8af9f76f2277ee31bbef85a902",
+      "bytes": 6201
+    },
+    "data/inputs/MnPS3_detailed_Jij.json": {
+      "sha256": "3d354b5fb7763c4830bb06fb2776e5bde7aa2ca1b6ccfcea4ecf5b4c5d4ef56d",
+      "bytes": 25141
+    },
+    "data/tb2j_examples/BiFeO3_SOC_exchange.out": {
+      "sha256": "e4bca6ae2a4e705da95ef6bec0760606b96284c116921b35895faa3ab2a86ae1",
+      "bytes": 21370
+    },
+    "data/tb2j_examples/CrI3_VASP_SOC_exchange.out": {
+      "sha256": "41380ff2290a8ce1b40c1c8ad6691b005374a50635f16b0e13aa7546c3d8d88b",
+      "bytes": 62752
+    },
+    "data/tb2j_examples/CrSBr_exchange.out": {
+      "sha256": "381770d58db79fa7c6edfc5cee7e9b124e3fb8b5737f0ff3278ce0c08ee1fbaa",
+      "bytes": 865340
+    },
+    "data/tb2j_examples/CuO_exchange.out": {
+      "sha256": "1988f5136cb14cda8ede2554066cbb0bab97a3fb670a7349504d378d02978afd",
+      "bytes": 1550548
+    },
+    "data/tb2j_examples/FeO_QE_exchange.out": {
+      "sha256": "03770d838e3e29f716d7031588dfd9ad5b3e25c50e29aa69efbc77b3b0f60be3",
+      "bytes": 231114
+    },
+    "data/tb2j_examples/FePS3_exchange.out": {
+      "sha256": "384cc4150fc74cefc48f0322add2c5715b8d67202236be349eb78a97495fe918",
+      "bytes": 824871
+    },
+    "data/tb2j_examples/FeP_exchange.out": {
+      "sha256": "a8f4adec5f612e3bff6ceec5d6e47535686b00a5b5987e12c3d919d7639b5707",
+      "bytes": 1104243
+    },
+    "data/tb2j_examples/Fe_SOC_exchange.out": {
+      "sha256": "7c043f7ae74698759a09afb490fa1409158261797792d84d860252f2aca34dac",
+      "bytes": 427474
+    },
+    "data/tb2j_examples/Mn5Si3_exchange.out": {
+      "sha256": "c20b918a68861a6535b0ad7799980829c369a40000f4158627408e5a23bf1b10",
+      "bytes": 13075618
+    },
+    "data/tb2j_examples/SrMnO3_VASP_exchange.out": {
+      "sha256": "026401b0af3c439660b2e7e1372e1a2670e10a0d2a7761dd6d96a382d1cc21c0",
+      "bytes": 61327
+    },
+    "data/tb2j_examples/hcpCo_exchange.out": {
+      "sha256": "9da3dc53135f3657962fd7dace6b4008998b9e79aa19297156a52bffb34cca96",
+      "bytes": 231214
+    },
+    "dataset/README.md": {
+      "sha256": "873bdf5ee2db125454a65af1c0950f977942ef4d5b3eaf42a7b5728d93552f23",
+      "bytes": 6803
+    },
+    "dataset/dft_tb2j/BiFeO3_SOC_exchange.out": {
+      "sha256": "e4bca6ae2a4e705da95ef6bec0760606b96284c116921b35895faa3ab2a86ae1",
+      "bytes": 21370
+    },
+    "dataset/dft_tb2j/CrI3_VASP_SOC_exchange.out": {
+      "sha256": "41380ff2290a8ce1b40c1c8ad6691b005374a50635f16b0e13aa7546c3d8d88b",
+      "bytes": 62752
+    },
+    "dataset/dft_tb2j/CrSBr_exchange.out": {
+      "sha256": "381770d58db79fa7c6edfc5cee7e9b124e3fb8b5737f0ff3278ce0c08ee1fbaa",
+      "bytes": 865340
+    },
+    "dataset/dft_tb2j/CuO_exchange.out": {
+      "sha256": "1988f5136cb14cda8ede2554066cbb0bab97a3fb670a7349504d378d02978afd",
+      "bytes": 1550548
+    },
+    "dataset/dft_tb2j/FeO_QE_exchange.out": {
+      "sha256": "03770d838e3e29f716d7031588dfd9ad5b3e25c50e29aa69efbc77b3b0f60be3",
+      "bytes": 231114
+    },
+    "dataset/dft_tb2j/FePS3_exchange.out": {
+      "sha256": "384cc4150fc74cefc48f0322add2c5715b8d67202236be349eb78a97495fe918",
+      "bytes": 824871
+    },
+    "dataset/dft_tb2j/FeP_exchange.out": {
+      "sha256": "a8f4adec5f612e3bff6ceec5d6e47535686b00a5b5987e12c3d919d7639b5707",
+      "bytes": 1104243
+    },
+    "dataset/dft_tb2j/Fe_SOC_exchange.out": {
+      "sha256": "7c043f7ae74698759a09afb490fa1409158261797792d84d860252f2aca34dac",
+      "bytes": 427474
+    },
+    "dataset/dft_tb2j/Mn5Si3_exchange.out": {
+      "sha256": "c20b918a68861a6535b0ad7799980829c369a40000f4158627408e5a23bf1b10",
+      "bytes": 13075618
+    },
+    "dataset/dft_tb2j/SrMnO3_VASP_exchange.out": {
+      "sha256": "026401b0af3c439660b2e7e1372e1a2670e10a0d2a7761dd6d96a382d1cc21c0",
+      "bytes": 61327
+    },
+    "dataset/dft_tb2j/hcpCo_exchange.out": {
+      "sha256": "9da3dc53135f3657962fd7dace6b4008998b9e79aa19297156a52bffb34cca96",
+      "bytes": 231214
+    },
+    "dataset/reference_inputs/MnPS3_detailed_Jij.json": {
+      "sha256": "3d354b5fb7763c4830bb06fb2776e5bde7aa2ca1b6ccfcea4ecf5b4c5d4ef56d",
+      "bytes": 25141
+    },
+    "dataset/synthetic_certified_224/dataset_v4_1_audit.json": {
+      "sha256": "e5d1a1e2e3b5abd149c805a6a50eb0b346b8121aa74b2d640a24070bb44f92e8",
+      "bytes": 280880
+    },
+    "dataset/synthetic_certified_224/dataset_v4_1_certified_224.pt": {
+      "sha256": "4b58c7a42862822b3159db8ed684cf42bf7b7fda6d20ec622b8bd5097f91403f",
+      "bytes": 22184477
+    },
+    "doc/01_dataset_inspection.ipynb": {
+      "sha256": "98e121ea7e15eebcad215d16f24fbc839232b71c4b353ea7b34adcdd494f06e8",
+      "bytes": 136664
+    },
+    "doc/02_training_workflow.ipynb": {
+      "sha256": "be85db842a45a44cafdc5bb3f5aa1e2cb7b71f4f31ade6b6c1a81b0d03546bca",
+      "bytes": 150469
+    },
+    "doc/03_inference_and_certification.ipynb": {
+      "sha256": "72705a2d201a7f6fb189143b76ff936bb3c03ce1bde05bd346a2733bac698289",
+      "bytes": 200595
+    },
+    "doc/04_figure_reproduction.ipynb": {
+      "sha256": "fd58e6d0606949070999d5e95b38d3b18e3ba270db6081e5e8949158f5870bf7",
+      "bytes": 212262
+    },
+    "doc/_config.yml": {
+      "sha256": "04b558c055594af89685e11f597f552fb90cc09cc177e0479cd7c253c7dfa57f",
+      "bytes": 631
+    },
+    "doc/_toc.yml": {
+      "sha256": "eca93774cb687ce0206e5ecf7bb4fe92ee37ef6c6ff6404bfff59b3af7cdfc66",
+      "bytes": 226
+    },
+    "doc/intro.md": {
+      "sha256": "a88e3db79a720498b8e03455834df58c63e6077f75aa32299a560d0142da0651",
+      "bytes": 2394
+    },
+    "doc/requirements.txt": {
+      "sha256": "ca6fa8b59f4b8dd937ee6ad5f3bca9c581b81234e9a395d9bcb3fe6c16833ef2",
+      "bytes": 112
+    },
+    "provenance/DATA_PROVENANCE_MANIFEST.json": {
+      "sha256": "d9f96f1632eb24f65aac673fdd124b819ad007acd50d2d8dc91729d77385b4a7",
+      "bytes": 12413
+    },
+    "pyproject.toml": {
+      "sha256": "612f3cff9b307bab73f25c9571f0c7e70f8c12928b87990b3eb9fd05554b3a36",
+      "bytes": 1362
+    },
+    "scripts/build_dataset_v4_certified.py": {
+      "sha256": "773dd8f37e40162053e178e8407b01fdfe2a12f9de2ba4bf523c612e8ad8a141",
+      "bytes": 29480
+    },
+    "scripts/c_baselines/std_samc_or.c": {
+      "sha256": "98d3e8672656c14261a6490e0887847f8cb2a698919a7a76620f634aee7d4bfe",
+      "bytes": 13060
+    },
+    "scripts/figures/_fig01_framework_helpers.py": {
+      "sha256": "7dcdb38ecd468efba3ec73a438739a68e1803277b17e92a34be9bd62d2b776e4",
+      "bytes": 31978
+    },
+    "scripts/figures/generate_all_figures.py": {
+      "sha256": "f07b43f6252c02b7b9a68ceec547dea33aefa0213678d6ac5b581ed9ca7fe52a",
+      "bytes": 3007
+    },
+    "scripts/figures/generate_fig01_primal_dual_framework.py": {
+      "sha256": "7b67f63e41c8841da146677af7b1dce7c3f14b48731efaed05b2f078d706a015",
+      "bytes": 4049
+    },
+    "scripts/figures/generate_fig02_flow4spin_architecture.py": {
+      "sha256": "42cd85a425aeba394a4d52bde61e90ce52beb4dd643ece0fa50522b4506dbee2",
+      "bytes": 33126
+    },
+    "scripts/figures/generate_fig03_frustrated_chiral_glass.py": {
+      "sha256": "26090b422ccea7022631956d47e239b2cb5721e70781a6c4b82dd798e85c7e04",
+      "bytes": 25414
+    },
+    "scripts/figures/generate_fig03_skyrmion_evolution.py": {
+      "sha256": "9971e7c511cfef9cc3e4b4994eab441ac6d9a1103910a60049bd7948f12c9f5f",
+      "bytes": 14391
+    },
+    "scripts/figures/generate_fig04_field_controlled_textures.py": {
+      "sha256": "39d987aa99ed408a810f3bac9fd29e28c350d39b053e188b80fa26c288dd977d",
+      "bytes": 14596
+    },
+    "scripts/figures/generate_fig05_dft_crystal_textures_and_cert.py": {
+      "sha256": "4ce7eaef956f5acbc4a4e5bb9578eaa986dc410e882ca30473432a007a1e7bfe",
+      "bytes": 16867
+    },
+    "scripts/figures/generate_fig06_local_vs_global_order.py": {
+      "sha256": "bb917adfcffe5dba436242969fb8afbc73d0ff520d4e65335343bc59f2c2b21b",
+      "bytes": 11388
+    },
+    "scripts/figures/generate_fig06_mesoscopic_textures_and_regimes.py": {
+      "sha256": "14d91e0c4ed233a46fde2e978db9c145da0048d607eea0d7fe20d4b84cbfdae4",
+      "bytes": 16170
+    },
+    "scripts/figures/generate_fig11_si_downfolding_reconstruction.py": {
+      "sha256": "a954b8d7d81b8f21a4f3c1dc6d291da5197805866a4108cf344a7fbdfedb1ee4",
+      "bytes": 32865
+    },
+    "scripts/figures/generate_figS3_pdfeir_extended.py": {
+      "sha256": "d22824b40d26741e2ea0902152a9dd67d2cc1fb48d7d93614205b312ecacbab9",
+      "bytes": 12865
+    },
+    "scripts/figures/generate_figS5_field_25cases.py": {
+      "sha256": "17bb78309e2ab2a619f79af28723e151bdc90e90b557d619fd730af00815f8e6",
+      "bytes": 7445
+    },
+    "scripts/figures/generate_figS6_inference_ablations.py": {
+      "sha256": "d0a7f6c11519c0d8ac0f76a03b9abca2130b2aa9b43567f3935fb38e84d3936d",
+      "bytes": 11765
+    },
+    "scripts/figures/generate_figS8_so3_and_scaling_diagnostics.py": {
+      "sha256": "11ba428b9df2c6c2329f28c63bcad72d8868f9a75b533ff18f53fbc4cac31f38",
+      "bytes": 9221
+    },
+    "scripts/figures/hofmann_magnetism_utils.py": {
+      "sha256": "ef6fc142e0dfc619797d0c9c8575ed18ec8f0ba59c9b27a30df5c1fcd058149f",
+      "bytes": 31774
+    },
+    "scripts/figures/pyvista_s1_3d_panels.py": {
+      "sha256": "de58d4a0aa40b6ec0e0fcec625e347b9cdc107074f394abc5d931db6e088b1b7",
+      "bytes": 17528
+    },
+    "scripts/refine_dataset_v4.py": {
+      "sha256": "baf409179f898d8a1f7ccb8fded701d9a7319dd9eec6fc8d87eee3a8ae9d928b",
+      "bytes": 17856
+    },
+    "scripts/run_diagnostics.py": {
+      "sha256": "4bfaba9a3f5eccd7d80a3cb7596fc407bfe1782313b068414824350486a62887",
+      "bytes": 2693
+    },
+    "scripts/run_v4_disordered_benchmarks.py": {
+      "sha256": "2acbb89e8b9f2ca22ab9f37e04a2d3cc1cc5ddf8fd5cf6b86edf3bd609a3bea0",
+      "bytes": 15342
+    },
+    "scripts/run_v4_disordered_viz.py": {
+      "sha256": "44bbb0f157e9baf22a597d3c57ebb506ca6bd7945ab91b434aef92f23a193ba8",
+      "bytes": 11609
+    },
+    "scripts/run_v4_mesoscopic_scaling.py": {
+      "sha256": "7fde57adc6296f0b3d99c5f689b5ff0ac404e21242a0c525c4116d63b2caccc2",
+      "bytes": 13794
+    },
+    "scripts/run_v4_pure_mc_supplement.py": {
+      "sha256": "3b1537d0df7f2cd058e72fc51ef33463b6ee02d8b42c9f022b5150a72b99656d",
+      "bytes": 28768
+    },
+    "scripts/run_v4_relaxation_trajectories.py": {
+      "sha256": "edf32341b6d3853e59c94ae2e4937db207227f9ee38533fcf97ce6526ec19b61",
+      "bytes": 8959
+    },
+    "scripts/run_v4_so3_stress.py": {
+      "sha256": "05d11aa49e3741c932a2fa0a97b1717aec5bd6ef8a336d8cd7cd995de392e56f",
+      "bytes": 7735
+    },
+    "scripts/run_verified_benchmarks.py": {
+      "sha256": "efc2bf616ac78ed0984f6c265b85dc9465f8577475cc273b88cfd5191f24a286",
+      "bytes": 140712
+    },
+    "scripts/train_flow4spin_ddp.py": {
+      "sha256": "ec59c9b1de3a6543dc80aca883afd72312dd41483f377dfc4d24ad9eefe16edf",
+      "bytes": 29073
+    },
+    "src/flow4spin/__init__.py": {
+      "sha256": "e351d69ae7187959f9487355d7488203ff075b78537b64f4543c13fc05e8959c",
+      "bytes": 1985
+    },
+    "src/flow4spin/diagnostics/__init__.py": {
+      "sha256": "6f53e312ee40dd744c36939042ef5cbb170ae4766603e1e4f01b791211ed718b",
+      "bytes": 1736
+    },
+    "src/flow4spin/diagnostics/checks.py": {
+      "sha256": "c0a6555e42e1191aa07eb74d951ca6d6e3fddf308fc04379fd8fdc33049480d6",
+      "bytes": 98870
+    },
+    "src/flow4spin/diagnostics/config.py": {
+      "sha256": "fb4bf41b2664222aa9a252f2d6456f999b70f83d0640c7968260802b46a3b13a",
+      "bytes": 2385
+    },
+    "src/flow4spin/neural/__init__.py": {
+      "sha256": "fa6c950b081f36a27c326f314307c9a8d17bc15247c67d18e8deb3d5c4f9aa85",
+      "bytes": 1527
+    },
+    "src/flow4spin/neural/geometry.py": {
+      "sha256": "f5086162c592eb96421e39d1a8ffc9c33d9aa1dbb0e47170506539a7c515a601",
+      "bytes": 16497
+    },
+    "src/flow4spin/neural/network.py": {
+      "sha256": "78fcf3b8830446448f19d2e69f98fe88996f9c986734742e4301a45bd998bacc",
+      "bytes": 35333
+    },
+    "src/flow4spin/neural/polish.py": {
+      "sha256": "ec92ac2001c726ee34a705605ff8b044f5dadc4ec1847a0b3fc4d7174aee1522",
+      "bytes": 18258
+    },
+    "src/flow4spin/neural/solver.py": {
+      "sha256": "cc2e44028a72098c60fa65d8e0b3fe386639a4d48b30febbeb7af51222dca963",
+      "bytes": 10170
+    },
+    "src/flow4spin/provenance/__init__.py": {
+      "sha256": "0488c893e2671b4987e9d74ea31e974769197fa2c937454450aa2df0c793389c",
+      "bytes": 434
+    },
+    "src/flow4spin/provenance/policy.json": {
+      "sha256": "7778c54bb94bb494cc297b3547e96eb3455d38d67657dbabd646bcf075456c0b",
+      "bytes": 1462
+    },
+    "src/flow4spin/provenance/rw_guard.py": {
+      "sha256": "df1688bba32e84f916a1dbcc47003117ad2680ee1bf96aaa4f807f9bf885bae3",
+      "bytes": 63553
+    },
+    "src/flow4spin/tensor/__init__.py": {
+      "sha256": "7932937cc109b9f7275f21401f8806affe6db7ddf0fb18e72c8409061e051b70",
+      "bytes": 1153
+    },
+    "src/flow4spin/tensor/baselines.py": {
+      "sha256": "a75a94b3232f56272a1d0c48c4ffcc04989964efa3d13134487f25d43c5a3f62",
+      "bytes": 14689
+    },
+    "src/flow4spin/tensor/datasets.py": {
+      "sha256": "6f75af05e8fe7c92dc674fe6560f58133e57decbdb79f54a9f3e537e08cfc9c1",
+      "bytes": 26293
+    },
+    "src/flow4spin/tensor/riemannian.py": {
+      "sha256": "69f35d3512a11b17b4f8b0448e588fd9477c8f6a85e5bbb0cefe3cb5bc858d3d",
+      "bytes": 7320
+    },
+    "src/flow4spin/tensor/schema.py": {
+      "sha256": "66960a96a696ad30b68fa3eefbbe037d0aef215bb2468f2ce5e9331bc9d440e9",
+      "bytes": 22507
+    },
+    "src/flow4spin/tensor/spirit_baseline.py": {
+      "sha256": "ea58f83de48ec86fe94e2a8e92a1a13ae96ae4edff1017fe6c8357a9593aacaa",
+      "bytes": 10777
+    },
+    "src/flow4spin/tensor/tensor_certificate.py": {
+      "sha256": "100dec76a4b962c8e9fd191ee11f79399c5568578c13d04bc1fd6687704c3992",
+      "bytes": 16213
+    },
+    "src/flow4spin/tensor/tensor_sdp.py": {
+      "sha256": "376986f4809256739e3cf3722c7a13f95d9ae6001090663f2d7d551c2c6a339c",
+      "bytes": 10771
+    },
+    "src/flow4spin/tensor/tight_bounds.py": {
+      "sha256": "86e05117abd0dba9ad6f12b35bd9e6bb5e048d8ada302eabb416930c49ce777e",
+      "bytes": 13430
+    },
+    "tests/test_flow4spin_release.py": {
+      "sha256": "9939ec2927e51212a6c367e92bd8a4842d7582b2fee3fcc99e98057f3f057707",
+      "bytes": 49899
+    }
+  },
+  "schema": "flow4spin-release-manifest-v4"
+}

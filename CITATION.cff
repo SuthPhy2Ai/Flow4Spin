@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "Flow4Spin: Primal-Dual SO(3)-Equivariant Riemannian Flow Matching and Exact Periodic Certification for Noncollinear and Frustrated Magnets"
+message: "If you use Flow4Spin in your research, please cite this software and the accompanying manuscript."
+type: software
+authors:
+  - name: "Flow4Spin Contributors"
+version: "4.0.0"
+license: MIT
+repository-code: "https://github.com/SuthPhy2Ai/Flow4Spin"
+url: "https://github.com/SuthPhy2Ai/Flow4Spin"
+keywords:
+  - computational magnetism
+  - noncollinear spin ground states
+  - frustrated magnetism
+  - Riemannian flow matching
+  - SO(3)-equivariant neural networks
+  - semidefinite programming
+  - exact energy lower bounds
+  - Dzyaloshinskii-Moriya interaction
+  - TB2J
