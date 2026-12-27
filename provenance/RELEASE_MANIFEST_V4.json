@@ -1,5 +1,5 @@
 {
-  "file_count": 116,
+  "file_count": 122,
   "files": {
     ".gitignore": {
       "sha256": "a450f9ee454103bb3db64efc4fedf8d7dd4f39d9fb56e3a7d42cc7798b03bb7d",
@@ -14,8 +14,32 @@
       "bytes": 1079
     },
     "README.md": {
-      "sha256": "b556185cf8a002e60ad130b33745bc5191ff5d5e1fab5790f4513842b656db68",
-      "bytes": 15763
+      "sha256": "cdd387559107b120b1531979322781c72ea299a05fbecb5242c85ea6e7d0c396",
+      "bytes": 20708
+    },
+    "assets/fig01_primal_dual_framework.png": {
+      "sha256": "94daae283943423468faacba8421f0142010dadd8cc6680abb823418e9d11d70",
+      "bytes": 431196
+    },
+    "assets/fig02_flow4spin_architecture.png": {
+      "sha256": "f6127a8b4fd920a75f2c690be7068ba6749739a4cdf377db34d123f304aa30d9",
+      "bytes": 559357
+    },
+    "assets/fig03_frustrated_chiral_glass.png": {
+      "sha256": "ea5009c1f54515bdb7dda49c8a3d1985e9b6b77ba46aef9bb0214169236304fe",
+      "bytes": 1170587
+    },
+    "assets/fig04_field_controlled_textures.png": {
+      "sha256": "bccd5a4cbd99737a82e95e39dbb450192b3571d8b2e471cdc8431b6411c8305e",
+      "bytes": 919424
+    },
+    "assets/fig05_dft_crystal_textures_and_cert.png": {
+      "sha256": "f8b87c21d9fb551189f07af9a248e2930887784cecd4504091f8f2641e2a7a1e",
+      "bytes": 545901
+    },
+    "assets/fig06_mesoscopic_textures_and_regimes.png": {
+      "sha256": "84e9e1dbe901c66c9b20015f44850cef9d8c9eaa52856305d52ca4e9c5ac6f2e",
+      "bytes": 1039966
     },
     "checkpoints/flow4spin_v4_seed42.pt": {
       "sha256": "4d15a3c9f80d21c8d29773dd1df35c247b752350a4f85a105b2ca06032f14828",
